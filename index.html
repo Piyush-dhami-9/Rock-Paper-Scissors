@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rock Paper Scissors</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="game-container">
+    <header>
+      <h1>Rock Paper Scissors</h1>
+
+      <!-- Ye hai for the score card vaala part  -->
+
+      <div class="score-row">
+        <div class="score-card player-card">
+          <span class="s-label">You</span>
+          <span class="s-val" id="pScore">0</span>
+        </div>
+        <div class="score-card draw-card">
+          <span class="s-label">Draws</span>
+          <span class="s-val" id="dScore">0</span>
+        </div>
+        <div class="score-card cpu-card">
+          <span class="s-label">CPU</span>
+          <span class="s-val" id="cScore">0</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- For the selection part  -->
+
+    <section class="pick-section">
+      <p class="pick-label">Pick your move</p>
+      <div class="choices">
+        <button class="choice" data-move="rock">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc2HuD_RD_fQnKCP43G2cNB4J2P1fUkAT8Qg&s"
+            alt="Rock">
+          <span>Rock</span>
+        </button>
+        <button class="choice" data-move="paper">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMWsuw8I3fOLm425J7Dn5hNd48wOtYHsPMVg&s"
+            alt="Paper">
+          <span>Paper</span>
+        </button>
+        <button class="choice" data-move="scissors">
+          <img src="https://rockpaperscissorsbykenny.netlify.app/img/scissors.png" alt="Scissors">
+          <span>Scissors</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- this shows your selection  -->
+    <section class="battle-section">
+      <div class="side-panel" id="playerPanel">
+        <p class="panel-label">You</p>
+        <div class="move-display">
+          <span class="waiting-text">—</span>
+        </div>
+      </div>
+
+      <div class="vs-col">
+        <div class="vs-ring">VS</div>
+      </div>
+
+      <!-- This shows computer selection -->
+      <div class="side-panel" id="computerPanel">
+        <p class="panel-label">Computer</p>
+        <div class="move-display">
+          <span class="waiting-text">—</span>
+        </div>
+      </div>
+      <div class="result-banner" id="resultBanner">Choose a move!</div>
+    </section>
+
+    <!-- adding up a reset button -->
+    <button class="reset-btn" id="resetBtn">↺ Reset scores</button>
+  </main>
+
+  <script src="fun.js"></script>
+</body>
+
+</html>
